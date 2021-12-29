@@ -10,7 +10,7 @@
 
 ## 증권사 API
 ### 제공처
- - 각 증권사 (https://aidalab.tistory.com/100)
+ - 각 증권사 (참조: https://aidalab.tistory.com/100)
  - 키움증권, 대신증권, 이베스트 투자증권, 유안타 확인함
 ### 장점
  - 거래 가능
