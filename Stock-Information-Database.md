@@ -2,6 +2,7 @@
 ### 제공처
  - [한국거래소](https://data.krx.co.kr/contents/MDC/DATA/datasale/index.cmd?viewNm=MDCDATA001)
  - [세이브로 증권정보포털](https://openplatform.seibro.or.kr/websquare/startup_control.jsp?w2xPath=/startup/intro/BIP_SUIW1014.xml)
+ - [코스콤 오픈플랫폼](https://koscom.gitbook.io/open-api/how-to-use/procedure)
 ### 장점
  - 안정적인 데이터
 ### 단점
