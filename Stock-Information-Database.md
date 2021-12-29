@@ -1,3 +1,4 @@
+# 조사
 ## 웹 API
 ### 제공처
  - [한국거래소](https://data.krx.co.kr/contents/MDC/DATA/datasale/index.cmd?viewNm=MDCDATA001)
@@ -26,4 +27,5 @@
  - 지연시간이 있을 수 있음 (네이버는 실시간, 추후 확인 필요)
  - 반복된 요청에 대한 제한이 있을 수 있음 (네이버)
 
+# 결론
 최종: 웹 scraping (naver, krx)
