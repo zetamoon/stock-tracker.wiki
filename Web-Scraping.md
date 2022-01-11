@@ -12,6 +12,9 @@ deprecated
 성공
 
 ## Naver API
+
+예시: 삼성
+
 ### 실시간 쿼리
 https://polling.finance.naver.com/api/realtime?query=SERVICE_ITEM:005930
 
